@@ -1,0 +1,1 @@
+![](https://github.com/scorraless03/3-Base-Buscaminas-Github/blob/master/Imagenes/mineGrande.png)
