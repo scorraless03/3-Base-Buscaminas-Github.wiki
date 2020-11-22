@@ -12,3 +12,24 @@
 		panelesJuego[i][j].add(iconoMina);
 		refrescarPantalla();
 	}</code></pre> 
+
+* **Reproducir sonido:** Esta función se basa en crear un hilo que reproduce el sonido de la explosión de la mina,  que se inicia cuando el jugador encuentra una mina, dando fin a la partida. Un poco de esta función seria el siguiente código: 
+
+<pre><code>public static void reproducirExplosion() throws JavaLayerException, InterruptedException, FileNotFoundException {
+        final Player explosion = new Player(new FileInputStream("src\\Buscaminas\\explosion.mp3"));
+        new Thread() {
+            public void run() {
+                try {
+                    while (true) {
+                        if (!explosion.play(1)) {
+                            break;
+                        }
+                    }
+                } catch (JavaLayerException e) {
+                    e.printStackTrace();
+                }
+            }
+        }.start();
+        Thread.sleep(6000);
+        explosion.close();
+    }</code></pre> 
