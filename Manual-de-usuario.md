@@ -19,10 +19,13 @@ Una ve abierta la ventana escribimos las siguientes lineas:
 ![](https://github.com/scorraless03/3-Base-Buscaminas-Github/blob/master/Imagenes/UsoJuego/victorioFinJuego2.PNG)
 
 <p>4.2 Por la explosión de una mina, esto signifina que se ha perdiso la partida y se tendrá que iniciar otra partida para volverlo a intentar. En este caso al haber explotado una mina aparece una ventana con un mensaje de que una mina ha explotado y sonará la explosión de la mina, al darle al botón de la ventana con el mensaje apareceran las minas y las casillas en las que no habia una mina se dehabilitarán.</p>
+
 ![](https://github.com/scorraless03/3-Base-Buscaminas-Github/blob/master/Imagenes/UsoJuego/derrotaFinJuego.PNG)
-![](https://github.com/scorraless03/3-Base-BuscaminasGithub/blob/master/Imagenes/UsoJuego/derrotafinJuego2.PNG)
+Una vez demos a "OK" apareceran las minas en sus posiciones.
 
-En los dos casos para iniciar una nueva partida se tiene que hacer clic en el botón "GO".
+![](https://github.com/scorraless03/3-Base-Buscaminas-Github/blob/master/Imagenes/UsoJuego/derrotafinJuego2.PNG)
 
-### Aquí dejo un pequeño video del funcionamiento del Busca minas. **Haz clic en la mina.**
+<p>En los dos casos para iniciar una nueva partida se tiene que hacer clic en el botón "GO".</p>
+
+##### Aquí dejo un pequeño video del funcionamiento del Busca minas. **Haz clic en la mina.**
 [![Watch the video](https://github.com/scorraless03/3-Base-Buscaminas-Github/blob/master/Imagenes/mineGrande.png)](https://www.youtube.com/watch?v=rVCp3YIqbPc)
